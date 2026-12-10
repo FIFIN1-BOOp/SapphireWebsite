@@ -4,7 +4,7 @@ param([int]$Port = 8080)
 $ErrorActionPreference = 'Stop'
 $root = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path
 $types = @{ '.html'='text/html; charset=utf-8'; '.css'='text/css; charset=utf-8'; '.js'='text/javascript; charset=utf-8';
-            '.png'='image/png'; '.ico'='image/x-icon'; '.svg'='image/svg+xml'; '.woff2'='font/woff2'; '.txt'='text/plain; charset=utf-8' }
+            '.png'='image/png'; '.webp'='image/webp'; '.ico'='image/x-icon'; '.svg'='image/svg+xml'; '.woff2'='font/woff2'; '.txt'='text/plain; charset=utf-8' }
 $listener = New-Object System.Net.HttpListener
 $listener.Prefixes.Add("http://localhost:$Port/")
 $listener.Start()
@@ -15,6 +15,10 @@ try {
     $path = [Uri]::UnescapeDataString($ctx.Request.Url.AbsolutePath).TrimStart('/')
     if ($path -eq '' -or $path.EndsWith('/')) { $path += 'index.html' }
     $file = [IO.Path]::GetFullPath((Join-Path $root $path))
+    # A folder without its trailing slash (like /news): send the browser to /news/ so it gets the folder's index.html
+    if (-not $path.EndsWith('index.html') -and (Test-Path $file -PathType Container)) {
+      $ctx.Response.StatusCode = 301; $ctx.Response.RedirectLocation = '/' + $path.TrimEnd('/') + '/'; $ctx.Response.Close(); continue
+    }
     $status = 200
     # Serve only files inside the site folder, and never hidden files such as .git
     if (-not $file.StartsWith($root + [IO.Path]::DirectorySeparatorChar) -or $path -match '(^|/)\.' -or -not (Test-Path $file -PathType Leaf)) {

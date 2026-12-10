@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Changelog | Sapphire Client</title>
+  <meta name="description" content="Every version of Sapphire Client and what changed in it.">
+  <meta name="theme-color" content="#05070D">
+  <link rel="canonical" href="https://sapphireclient.org/changelog/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Sapphire Client">
+  <meta property="og:title" content="Changelog | Sapphire Client">
+  <meta property="og:description" content="Every version of Sapphire Client and what changed in it.">
+  <meta property="og:url" content="https://sapphireclient.org/changelog/">
+  <meta property="og:image" content="https://sapphireclient.org/assets/screens/home@2x.webp">
+  <link rel="icon" href="/assets/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/assets/logo.png">
+  <link rel="preload" href="/fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/theme.css">
+  <link rel="stylesheet" href="/css/site.css">
+  <script src="/js/menu.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Navigation: the same in every page. -->
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="/" aria-label="Sapphire Client home">
+        <img src="/assets/logo.png" alt="" width="38" height="38">
+        <span>Sapphire Client</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu"><span></span></button>
+      <nav class="nav-links" id="nav-menu" aria-label="Main">
+        <ul>
+          <li><a class="nav-link" href="/news/">News</a></li>
+          <li><a class="nav-link" href="/changelog/" aria-current="page">Changelog</a></li>
+          <li><a class="nav-link" href="/#features">Features</a></li>
+          <li><a class="nav-link" href="/support/">Support</a></li>
+          <li>
+            <details class="dropdown">
+              <summary>Socials <svg class="caret" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+              <ul class="dropdown-menu">
+                <li>Discord <span class="soon">coming soon</span></li>
+                <li>YouTube <span class="soon">coming soon</span></li>
+                <li>TikTok <span class="soon">coming soon</span></li>
+              </ul>
+            </details>
+          </li>
+        </ul>
+        <a class="btn-download" href="/#download">Download</a>
+      </nav>
+      <div class="nav-backdrop" aria-hidden="true"></div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="sparkles"><i></i><i></i><i></i></div>
+        <span class="shard shard-1"></span><span class="shard shard-2"></span><span class="shard shard-3"></span>
+        <span class="shard shard-4"></span><span class="shard shard-5"></span><span class="shard shard-6"></span>
+      </div>
+      <div class="wrap reveal">
+        <p class="eyebrow">Release notes</p>
+        <h1 id="page-title">Changelog</h1>
+        <p>Every version of Sapphire Client and what changed in it.</p>
+      </div>
+    </section>
+    <div class="page-body narrow">
+      <div class="releases">
+        <!--
+          To add a version: copy the whole <article class="release"> block below, paste it ABOVE this one
+          (newest first), then change the id, version, date and lists. Delete any section that has no items.
+        -->
+        <article class="release panel reveal" id="v0.1.0">
+          <div class="release-head">
+            <h2>Version 0.1.0</h2>
+            <span class="tag">In development</span>
+            <time datetime="2026-12-10">December 10, 2026</time>
+          </div>
+          <p>The first version of Sapphire Client: the launcher itself, for Windows.</p>
+
+          <h3 class="added">Added</h3>
+          <ul>
+            <li>Microsoft sign-in in your browser, with a check that your account owns Minecraft: Java Edition. Several accounts with a quick switcher. No offline mode.</li>
+            <li>Sign-ins stored only in Windows Credential Manager, never in plain files or logs.</li>
+            <li>Profiles, each with its own folder for mods, configs, resource packs, shader packs, worlds and settings. Create, copy, rename, delete (to a recycle folder first), set an icon and open the folder.</li>
+            <li>Minecraft versions from Mojang's official list, Fabric installed automatically, and every download checked against its published hash.</li>
+            <li>Java found on your PC, or the right version downloaded for you.</li>
+            <li>Memory slider and extra Java arguments per profile, and a live game log that hides sign-in tokens.</li>
+            <li>Modrinth mod browser with filters, mod pages, one-click install with the mods they need, updates, removal, and turning mods on or off.</li>
+            <li>Modpack (.mrpack) import and export, with a preview of everything a pack contains before it installs.</li>
+            <li>Performance profile: a new Fabric profile with well-known performance mods and tuned settings, each explained.</li>
+            <li>Boost FPS: shows which performance mods a profile is missing and installs them in one click.</li>
+            <li>Update all, with a snapshot first and one-click Undo.</li>
+            <li>Repair mods: finds wrong versions, missing mods, clashes and duplicates, and offers a fix for each.</li>
+            <li>Crash help: after a failed start, names the mod that most likely caused it and offers to roll back, downgrade or turn it off.</li>
+            <li>Game settings editor for the most-used options, with a backup before every save.</li>
+            <li>Optimized Java settings with an automatic fallback, a memory suggestion, and "When the game starts" options (keep open, minimize to tray or close).</li>
+            <li>Graphics card suggestion for PCs with two GPUs, applied only when you click Apply, with Undo.</li>
+            <li>Signed launcher files checked at every start, with one-click Repair.</li>
+            <li>First-start notice explaining the file check, and your player's head in the "Playing as" card.</li>
+          </ul>
+
+          <h3 class="improved">Improved</h3>
+          <ul>
+            <li>New black-to-sapphire look with a Home page and a big Play button.</li>
+            <li>Mod browser as a responsive grid of cards.</li>
+            <li>Profile pages with tabs: Overview, Mods, Game settings, and Java &amp; memory.</li>
+            <li>Smooth scrolling everywhere, and layouts that fit smaller windows.</li>
+            <li>The new Sapphire Client icon for the window, tray and app.</li>
+          </ul>
+
+          <h3 class="fixed">Fixed</h3>
+          <ul>
+            <li>Updates offered beta versions; now they offer full releases only, unless you choose to include betas.</li>
+            <li>A required mod could be installed for a different game version; now only files for your exact version are used.</li>
+            <li>Install buttons in the mod browser didn't line up.</li>
+            <li>Removing a mod that didn't come from Modrinth now moves it to the recycle folder instead of deleting it.</li>
+            <li>Sign-in errors now show Microsoft's full explanation.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer: the same in every page. -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="disclaimer">NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</p>
+      <ul class="footer-links">
+        <li>Contact: support@sapphireclient.org <span class="soon">(coming soon)</span></li>
+        <li><a href="/privacy.html">Privacy policy</a></li>
+        <li>© 2026 Sapphire Client</li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,21 +1,32 @@
 # Sapphire Client website
 
-The public website for Sapphire Client at https://sapphireclient.org: a landing page, a privacy policy and a 404 page.
+The public website for Sapphire Client at https://sapphireclient.org.
 This repository is **public** and holds the website only.
 
 ## Layout
-- `index.html`, `privacy.html`, `404.html`: the pages (plain HTML; header and footer are repeated in each page).
+- Pages (plain HTML): `index.html` (home), `news/index.html` + one file per post in `news/`, `changelog/index.html`,
+  `support/index.html`, `privacy.html`, `404.html`.
+- The navigation bar and footer are repeated in every page, marked with HTML comments. Change all pages together.
+  The current page's nav link carries `aria-current="page"`.
+- New changelog version: copy one `<article class="release">` block in `changelog/index.html` and paste it above (newest first).
+- New news post: copy one `<li class="post-card">` in `news/index.html`, and copy a post page in `news/`.
 - `css/theme.css`: the ONE place for colours, copied from the launcher's `src/SapphireClient.App/Themes/SapphireColors.axaml`. Keep them in step.
-- `css/site.css`: layout and components; uses only the variables from `theme.css`.
+- `css/site.css`: layout, components and motion; uses only the variables from `theme.css`.
+- `js/menu.js`: the ONLY script. It runs the phone slide-in menu and closes the SOCIALS dropdown. Without it the site still works (links wrap).
 - `fonts/InterVariable.woff2` + `fonts/LICENSE-Inter.txt`: self-hosted Inter (SIL Open Font License).
 - `assets/logo.png`, `assets/favicon.ico`: one file each, replaceable. They come from the launcher repo's `design/exports/` (`icon-512.png`, `sapphire.ico`).
-- `assets/screenshot.png` (2x) and `assets/screenshot-1x.png`: the launcher's Home page, rendered off-screen from our own launcher.
+- `assets/screens/*.webp`: launcher pages (home, mods, profile, boost) rendered off-screen from our own launcher, at 1x and 2x (`@2x`).
+
+## Motion
+- Animate only `transform` and `opacity` (glows change via the opacity of a pseudo-element, not box-shadow).
+- Every animation sits inside `@media (prefers-reduced-motion: no-preference)`. Scroll-reveal uses CSS scroll-driven
+  animations (`.reveal`) and simply shows the content where they aren't supported.
 - `CNAME`: the custom domain for GitHub Pages. `.nojekyll`: serve files as they are.
 - `tools/preview.ps1`: local preview server (`powershell -ExecutionPolicy Bypass -File tools\preview.ps1`, then open http://localhost:8080/).
 
 ## Rules (permanent)
 - **Website only.** No launcher code, no keys, no tokens, no secrets, no private email addresses or personal data in this repo. It is public.
-- **Plain HTML + CSS + minimal JS.** No frameworks, build steps, trackers, analytics, cookies, external fonts or CDNs. Everything is served from this site. Keep pages fast and light.
+- **Plain HTML + CSS + minimal JS** (only `js/menu.js`, for the menu). No frameworks, build steps, trackers, analytics, cookies, external fonts or CDNs. Everything is served from this site. Keep pages fast and light.
 - **Theme:** the launcher's colours, from `css/theme.css` only (gradient #05070D → #0B1F4D, sapphire #0F52BA, glow #3B82F6, white headings, #9FB3D1 secondary text).
 - **Responsive and accessible:** phone to desktop, good contrast, alt text on every meaningful image, visible keyboard focus, respect reduced motion.
 - **Every page's footer** shows "NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.", the contact (support@sapphireclient.org, coming soon) and a link to the privacy policy.
