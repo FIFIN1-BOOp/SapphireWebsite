@@ -1,0 +1,17 @@
+# OS / editor clutter
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/*
+!.vscode/settings.json
+*.swp
+
+# Never commit secrets or local config
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.local.*
+secrets/

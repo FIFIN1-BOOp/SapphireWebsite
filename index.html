@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Sapphire Client: a lightweight, ad-free launcher built for performance</title>
+  <meta name="description" content="Sapphire Client is a lightweight, ad-free Minecraft: Java Edition launcher with profiles, a Modrinth mod browser and performance profiles. No ads, no telemetry.">
+  <meta name="theme-color" content="#05070D">
+  <link rel="canonical" href="https://sapphireclient.org/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sapphire Client">
+  <meta property="og:description" content="A lightweight, ad-free Minecraft launcher built for performance.">
+  <meta property="og:url" content="https://sapphireclient.org/">
+  <meta property="og:image" content="https://sapphireclient.org/assets/screenshot-1x.png">
+  <link rel="icon" href="/assets/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/assets/logo.png">
+  <link rel="preload" href="/fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/theme.css">
+  <link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="Sapphire Client home">
+        <img src="/assets/logo.png" alt="" width="36" height="36">
+        <span>Sapphire Client</span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="#features">Features</a>
+        <a href="#faq">FAQ</a>
+        <a href="/privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <img class="hero-logo" src="/assets/logo.png" alt="Sapphire Client logo: a blue sapphire gem with an S" width="132" height="132">
+        <p class="eyebrow">Minecraft: Java Edition launcher</p>
+        <h1>Sapphire Client</h1>
+        <p class="pitch">A lightweight, ad-free Minecraft launcher built for performance</p>
+        <button class="play" type="button" disabled>Coming soon</button>
+        <p class="hero-note">In development. Windows first.</p>
+      </div>
+    </section>
+
+    <section class="shot" aria-label="Screenshot">
+      <div class="wrap">
+        <figure>
+          <div class="shot-frame">
+            <img src="/assets/screenshot-1x.png"
+                 srcset="/assets/screenshot-1x.png 1180w, /assets/screenshot.png 2360w"
+                 sizes="(max-width: 1168px) calc(100vw - 48px), 1120px"
+                 width="1180" height="740"
+                 alt="The Sapphire Client home screen: a profile called PvP for version 1.21.11 with Fabric, a large Play button, profile cards, recently installed mods and a what's new list.">
+          </div>
+          <figcaption>The launcher's home screen, version 0.1.0 in development.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="features-title">Everything you need, nothing you don't</h2>
+          <p>Sapphire Client keeps the launcher itself small and fast, so your PC's power goes to the game.</p>
+        </div>
+        <ul class="features">
+          <li class="feature panel">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="m3 13 9 5 9-5"/><path d="m3 17.5 9 5 9-5" opacity=".6"/></svg>
+            </div>
+            <h3>Profiles</h3>
+            <p>Each profile has its own version, mods, settings, resource packs and worlds. Several profiles can share one version without sharing anything else.</p>
+          </li>
+          <li class="feature panel">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            </div>
+            <h3>Modrinth mod browser</h3>
+            <p>Search Modrinth, read mod pages, and install with one click. Required mods come along automatically, and modpacks (.mrpack) import and export.</p>
+          </li>
+          <li class="feature panel">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg>
+            </div>
+            <h3>Performance profiles and Boost FPS</h3>
+            <p>One click sets up a profile with well-known performance mods and tuned settings. Boost FPS shows which of them an existing profile is missing.</p>
+          </li>
+          <li class="feature panel">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4 2.6-2.6Z"/></svg>
+            </div>
+            <h3>Repair mods, with undo</h3>
+            <p>Finds wrong versions, missing dependencies, clashing mods and duplicates, and shows the fix for each. A snapshot is taken first, so one click undoes it.</p>
+          </li>
+          <li class="feature panel">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
+            </div>
+            <h3>Signed and verified files</h3>
+            <p>The launcher checks its own program files against a signed list every time it starts. Downloads are checked against their published hashes before use.</p>
+          </li>
+          <li class="feature panel">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m5.6 5.6 12.8 12.8"/></svg>
+            </div>
+            <h3>No ads, no telemetry</h3>
+            <p>No ads, no tracking and no usage data sent anywhere. Your mods, configs and worlds are yours and are never checked or reported.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="faq-title">Questions</h2>
+        </div>
+        <div class="faq">
+          <details class="panel">
+            <summary>When can I download it?</summary>
+            <div><p>Sapphire Client is still in development. The download button on this page goes live when the first release is ready.</p></div>
+          </details>
+          <details class="panel">
+            <summary>Do I need to own Minecraft?</summary>
+            <div><p>Yes. You sign in with your Microsoft account, and Sapphire Client checks that it owns Minecraft: Java Edition. There is no offline mode.</p></div>
+          </details>
+          <details class="panel">
+            <summary>Does Sapphire Client see my password?</summary>
+            <div><p>No. You sign in on Microsoft's own page in your web browser. The sign-in is saved only on your PC, in Windows Credential Manager. Read more in the <a href="/privacy.html">privacy policy</a>.</p></div>
+          </details>
+          <details class="panel">
+            <summary>Where do mods and game files come from?</summary>
+            <div><p>Straight from the official sources: Minecraft from Mojang, Fabric from Fabric, and mods from Modrinth. Every download is checked against its published hash. Sapphire Client never hosts or bundles Minecraft files.</p></div>
+          </details>
+          <details class="panel">
+            <summary>Will the launcher check or block my mods?</summary>
+            <div><p>No. Your mods, configs, resource packs, shader packs, worlds and profiles are yours. Only Sapphire Client's own program files are verified.</p></div>
+          </details>
+          <details class="panel">
+            <summary>Which systems will it run on?</summary>
+            <div><p>Windows comes first. The launcher is built so that macOS and Linux versions are possible later.</p></div>
+          </details>
+          <details class="panel">
+            <summary>Is Sapphire Client made by Mojang or Microsoft?</summary>
+            <div><p>No. Sapphire Client is an independent project. It is not an official Minecraft product and is not approved by or associated with Mojang or Microsoft.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="disclaimer">NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</p>
+      <ul class="footer-links">
+        <li>Contact: support@sapphireclient.org <span class="soon">(coming soon)</span></li>
+        <li><a href="/privacy.html">Privacy policy</a></li>
+        <li>© 2026 Sapphire Client</li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
