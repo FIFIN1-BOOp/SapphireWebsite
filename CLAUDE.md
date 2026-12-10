@@ -1,3 +1,4 @@
+
 # Sapphire Client website
 
 The public website for Sapphire Client at https://sapphireclient.org.
@@ -16,13 +17,13 @@ This repository is **public** and holds the website only.
 - `fonts/InterVariable.woff2` + `fonts/LICENSE-Inter.txt`: self-hosted Inter (SIL Open Font License).
 - `assets/logo.png`, `assets/favicon.ico`: one file each, replaceable. They come from the launcher repo's `design/exports/` (`icon-512.png`, `sapphire.ico`).
 - `assets/screens/*.webp`: launcher pages (home, mods, profile, boost) rendered off-screen from our own launcher, at 1x and 2x (`@2x`).
+- `CNAME`: the custom domain for GitHub Pages. `.nojekyll`: serve files as they are.
+- `tools/preview.ps1`: local preview server (`powershell -ExecutionPolicy Bypass -File tools\preview.ps1`, then open http://localhost:8080/).
 
 ## Motion
 - Animate only `transform` and `opacity` (glows change via the opacity of a pseudo-element, not box-shadow).
 - Every animation sits inside `@media (prefers-reduced-motion: no-preference)`. Scroll-reveal uses CSS scroll-driven
   animations (`.reveal`) and simply shows the content where they aren't supported.
-- `CNAME`: the custom domain for GitHub Pages. `.nojekyll`: serve files as they are.
-- `tools/preview.ps1`: local preview server (`powershell -ExecutionPolicy Bypass -File tools\preview.ps1`, then open http://localhost:8080/).
 
 ## Rules (permanent)
 - **Website only.** No launcher code, no keys, no tokens, no secrets, no private email addresses or personal data in this repo. It is public.
