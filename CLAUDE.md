@@ -30,7 +30,7 @@ This repository is **public** and holds the website only.
 - **Plain HTML + CSS + minimal JS** (only `js/menu.js`, for the menu). No frameworks, build steps, trackers, analytics, cookies, external fonts or CDNs. Everything is served from this site. Keep pages fast and light.
 - **Theme:** the launcher's colours, from `css/theme.css` only (gradient #05070D → #0B1F4D, sapphire #0F52BA, glow #3B82F6, white headings, #9FB3D1 secondary text).
 - **Responsive and accessible:** phone to desktop, good contrast, alt text on every meaningful image, visible keyboard focus, respect reduced motion.
-- **Every page's footer** shows "NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.", the contact (support@sapphireclient.org, coming soon) and a link to the privacy policy.
+- **Every page's footer** shows "NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.", the contact email (support@sapphireclient.org, as a mailto link) and a link to the privacy policy.
 - **Never use Minecraft's logo, fonts or official artwork** (including Mojang's default skins). Only our own screenshots of our own launcher, with sample accounts that use original names and skins.
 - The name must never contain Minecraft, Mojang, Microsoft or Xbox.
 - **The privacy policy must match what the launcher really does** (sign-in, local storage, the hosts in the launcher's `HostAllowlist.cs`, no telemetry, file-check reports). Update it, with a new "Last updated" date, before any online feature launches.
