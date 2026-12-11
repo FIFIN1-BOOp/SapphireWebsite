@@ -70,13 +70,13 @@
       </div>
     </section>
     <article class="doc page-body narrow">
-      <p class="updated">Last updated: <time datetime="2026-12-10">December 10, 2026</time></p>
+      <p class="updated">Last updated: <time datetime="2026-12-11">December 11, 2026</time></p>
 
       <div class="callout panel">
         <p><strong>The short version.</strong> Sapphire Client has no telemetry, no ads and no tracking. Your sign-in stays on your PC. The launcher talks only to the services it needs to sign you in and download the game, Fabric, Java and mods. It doesn't send anything to us today.</p>
       </div>
 
-      <p>This policy covers the Sapphire Client launcher (version 0.1.0, still in development) and this website. We will update it before any online features launch, and the date above will change when we do.</p>
+      <p>This policy covers the Sapphire Client launcher (version 0.1.0, still in development), its in-game mod and this website. We will update it before any online features launch, and the date above will change when we do.</p>
 
       <h2>Signing in</h2>
       <ul>
@@ -118,6 +118,19 @@
         </tbody>
       </table>
       <p>Nothing a server sends can run code on your PC or change your files: downloads are checked against their published hashes before they're used.</p>
+
+      <h2>The in-game Sapphire mod</h2>
+      <p>The launcher can load Sapphire's own in-game mod (HUD, menus, chat tools). By default it connects to nothing. Two optional features use the internet, and both are off until you switch them on:</p>
+      <table class="hosts">
+        <thead>
+          <tr><th scope="col">Feature</th><th scope="col">What is sent</th><th scope="col">Addresses</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Tier Tagger</td><td>The player IDs (UUIDs) of players near you or in the player list, to look up their PvP tiers. The <code>/tier</code> command sends the name you type. The answers (tiers and region only) are kept on your PC for an hour.</td><td><code>mctiers.net</code>, <code>subtiers.net</code></td></tr>
+          <tr><td>Chat › Translate</td><td>The text of a chat line, only when you click its [T] button, and your game language. MyMemory keeps the texts it's sent, under its own terms. Limited to 5,000 characters a day.</td><td><code>api.mymemory.translated.net</code></td></tr>
+        </tbody>
+      </table>
+      <p>The mod's emoji images, sounds and fonts are built in and never downloaded. The mod never sends anything to us, and its crash and anti-crash reports are saved only in your game's <code>logs</code> folder.</p>
 
       <h2>What we never collect</h2>
       <ul>
