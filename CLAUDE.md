@@ -10,7 +10,7 @@ This repository is **public** and holds the website only.
 - The navigation bar and footer are repeated in every page, marked with HTML comments. Change all pages together.
   The current page's nav link carries `aria-current="page"`.
 - New changelog version: copy one `<article class="release">` block in `changelog/index.html` and paste it above (newest first).
-- New news post: copy one `<li class="post-card">` in `news/index.html`, and copy a post page in `news/`.
+- New news post: copy one `<li class="post-card">` in `news/index.html`, copy a post page in `news/`, and add the post to `news/feed.json` (title, date as YYYY-MM-DD, one-line summary, url on this site). The launcher's Home page reads that file as plain data: keep it small (under 64 KB), only links to sapphireclient.org, no HTML.
 - `css/theme.css`: the ONE place for colours, copied from the launcher's `src/SapphireClient.App/Themes/SapphireColors.axaml`. Keep them in step.
 - `css/site.css`: layout, components and motion; uses only the variables from `theme.css`.
 - `js/menu.js`: the ONLY script. It runs the phone slide-in menu and closes the SOCIALS dropdown. Without it the site still works (links wrap).
