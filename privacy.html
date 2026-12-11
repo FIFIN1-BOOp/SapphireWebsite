@@ -70,13 +70,13 @@
       </div>
     </section>
     <article class="doc page-body narrow">
-      <p class="updated">Last updated: <time datetime="2026-12-11">December 11, 2026</time></p>
+      <p class="updated">Last updated: <time datetime="2026-12-12">December 12, 2026</time></p>
 
       <div class="callout panel">
-        <p><strong>The short version.</strong> Sapphire Client has no telemetry, no ads and no tracking. Your sign-in stays on your PC. The launcher talks only to the services it needs to sign you in and download the game, Fabric, Java and mods. It doesn't send anything to us today.</p>
+        <p><strong>The short version.</strong> Sapphire Client has no telemetry, no ads and no tracking. Your sign-in stays on your PC. The launcher talks only to the services it needs to sign you in and download the game, Fabric, Java and mods. It doesn't send anything to us today; the only thing it fetches from our own website is the news shown on its Home page.</p>
       </div>
 
-      <p>This policy covers the Sapphire Client launcher (version 0.5.0, still in development), its in-game mod and this website. We will update it before any online features launch, and the date above will change when we do.</p>
+      <p>This policy covers the Sapphire Client launcher (version 0.6.0, still in development), its in-game mod and this website. We will update it before any online features launch, and the date above will change when we do.</p>
 
       <h2>Signing in</h2>
       <ul>
@@ -91,9 +91,15 @@
         <li><strong>Accounts:</strong> your player name, your player ID (UUID) and your skin's public texture code. No email address and no tokens.</li>
         <li><strong>Settings and profiles:</strong> your launcher settings, including the date you accepted the first-start notice, and your profiles with their mods, configs, resource packs and worlds.</li>
         <li><strong>Downloads cache:</strong> game versions, libraries, assets, Java and skin pictures, so they don't need downloading again.</li>
+        <li><strong>Playtime:</strong> when you played each profile, for how long, and the server addresses you joined (read from the game's own log). You can clear it per profile.</li>
+        <li><strong>Skin library:</strong> skin pictures you chose to save, so you can switch back to them.</li>
+        <li><strong>News:</strong> a copy of the latest news from this website, so Home can show it offline.</li>
         <li><strong>Logs:</strong> game logs and a sign-in error log. Tokens and sign-in codes are masked before anything is written.</li>
         <li><strong>File check reports:</strong> see below.</li>
       </ul>
+
+      <h2>Share codes</h2>
+      <p>A share code (or <code>.sapphire-profile</code> file) is made only when you click Share profile, and you decide who gets it. It contains the profile's name, Minecraft version and loader, its Modrinth mods by ID and version, the game settings the launcher shows, and the Java preset and memory. It never contains mods you added yourself (only their file names), worlds, screenshots, logs, accounts, your server list, resource packs or your own Java arguments. Nothing is uploaded: the code holds everything itself.</p>
 
       <h2>File check reports</h2>
       <p>Each time it starts, the launcher checks its own program files against a signed list. Your mods, configs, resource packs, shader packs, worlds and profiles are never checked or reported.</p>
@@ -109,10 +115,11 @@
         <tbody>
           <tr><td>Microsoft</td><td>Signing in with your Microsoft account</td><td><code>login.microsoftonline.com</code>, <code>login.live.com</code> and other Microsoft sign-in addresses</td></tr>
           <tr><td>Xbox Live (Microsoft)</td><td>The Xbox sign-in step that Minecraft requires</td><td><code>user.auth.xboxlive.com</code>, <code>xsts.auth.xboxlive.com</code></td></tr>
-          <tr><td>Mojang</td><td>Checking game ownership and getting your player profile; downloading game versions, libraries and assets</td><td><code>api.minecraftservices.com</code>, <code>piston-meta.mojang.com</code>, <code>piston-data.mojang.com</code>, <code>libraries.minecraft.net</code>, <code>resources.download.minecraft.net</code></td></tr>
+          <tr><td>Mojang</td><td>Checking game ownership and getting your player profile; changing your skin or cape, only when you press Apply (the skin picture you chose is uploaded to Mojang); downloading game versions, libraries and assets</td><td><code>api.minecraftservices.com</code>, <code>piston-meta.mojang.com</code>, <code>piston-data.mojang.com</code>, <code>libraries.minecraft.net</code>, <code>resources.download.minecraft.net</code></td></tr>
           <tr><td>Mojang skin server</td><td>Downloading your skin picture for the "Playing as" card (public, no sign-in sent)</td><td><code>textures.minecraft.net</code></td></tr>
           <tr><td>Fabric</td><td>Installing the Fabric mod loader</td><td><code>meta.fabricmc.net</code>, <code>maven.fabricmc.net</code></td></tr>
-          <tr><td>Modrinth</td><td>Searching for mods (your search words are sent), mod pages and pictures, and mod downloads</td><td><code>api.modrinth.com</code>, <code>cdn.modrinth.com</code></td></tr>
+          <tr><td>Modrinth</td><td>Searching for mods (your search words are sent), mod pages and pictures, mod downloads, and checking the mods in a share code you import</td><td><code>api.modrinth.com</code>, <code>cdn.modrinth.com</code></td></tr>
+          <tr><td>Sapphire Client website</td><td>The news on the launcher's Home page: one small data file, at most every 6 hours and never while a game runs. Nothing about you is sent beyond what any website visit includes; the site is hosted by GitHub Pages.</td><td><code>sapphireclient.org</code></td></tr>
           <tr><td>Adoptium and GitHub</td><td>Downloading Java, only if the right version isn't already on your PC</td><td><code>api.adoptium.net</code>, <code>github.com</code> and GitHub's download addresses</td></tr>
           <tr><td>GitHub and GitLab</td><td>Only when you import a modpack that lists files hosted there</td><td><code>raw.githubusercontent.com</code>, <code>gitlab.com</code></td></tr>
         </tbody>

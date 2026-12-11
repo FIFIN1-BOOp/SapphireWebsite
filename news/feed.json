@@ -1,6 +1,12 @@
 {
   "posts": [
     {
+      "title": "Sapphire Client 0.6.0",
+      "date": "2026-12-12",
+      "summary": "Starts about twice as fast, plus screenshots, a skin manager, playtime, a crash helper, share codes, and waypoints and more in game.",
+      "url": "/changelog/#v0.6.0"
+    },
+    {
       "title": "Introducing Sapphire Client",
       "date": "2026-12-10",
       "summary": "A lightweight, ad-free launcher for Minecraft: Java Edition, built for performance. What it does, what's in the first version, and what comes next.",
