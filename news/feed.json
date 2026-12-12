@@ -1,6 +1,12 @@
 {
   "posts": [
     {
+      "title": "Sapphire Client 0.8.0",
+      "date": "2026-12-12",
+      "summary": "Choose which Sapphire features load, restart straight back into your world or server, and a keybind keyboard with Shift/Ctrl/Alt combos in game.",
+      "url": "/changelog/#v0.8.0"
+    },
+    {
       "title": "Sapphire Client 0.7.0",
       "date": "2026-12-12",
       "summary": "Change your mods while you play, plus a full keyboard keystrokes layout, typing sounds, a potion counter and a full colour picker in game.",
