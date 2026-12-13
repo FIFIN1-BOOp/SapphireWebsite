@@ -1,6 +1,12 @@
 {
   "posts": [
     {
+      "title": "Sapphire Client 0.9.0",
+      "date": "2026-12-13",
+      "summary": "Max performance in one click with Undo, a low-latency Java preset, C2ME and ScalableLux in Boost FPS, and a warning when your PC is low on memory.",
+      "url": "/changelog/#v0.9.0"
+    },
+    {
       "title": "Sapphire Client 0.8.0",
       "date": "2026-12-12",
       "summary": "Choose which Sapphire features load, restart straight back into your world or server, and a keybind keyboard with Shift/Ctrl/Alt combos in game.",
