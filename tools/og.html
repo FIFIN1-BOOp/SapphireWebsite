@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<!-- Source of site/assets/og.png, the 1200×630 social preview. Not published.
+     Render: msedge --headless --window-size=1200,630 --screenshot=site/assets/og.png tools/og.html -->
+<html lang="en" data-theme="sapphire">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../site/css/theme.css">
+<style>
+@font-face { font-family: "Inter"; src: url("../site/fonts/InterVariable.woff2") format("woff2"); font-weight: 100 900; }
+html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+body { font-family: Inter, sans-serif; color: var(--text); display: grid; grid-template-columns: 1fr 420px; align-items: center; padding: 0 64px 0 80px; box-sizing: border-box;
+  background:
+    radial-gradient(45% 70% at 78% 45%, rgba(var(--glow), .34) 0%, rgba(var(--glow), .30) 10%, rgba(var(--glow), .23) 22%, rgba(var(--glow), .15) 35%,
+      rgba(var(--glow), .08) 50%, rgba(var(--glow), .04) 64%, rgba(var(--glow), .015) 78%, rgba(var(--glow), 0) 100%),
+    linear-gradient(160deg, var(--bg-0) 0%, var(--bg-1) 50%, var(--bg-2) 100%); }
+p { margin: 0; }
+.eyebrow { color: var(--accent); font-weight: 650; font-size: 24px; letter-spacing: .06em; text-transform: uppercase; margin-bottom: 14px; }
+h1 { margin: 0; font-size: 92px; line-height: 1; font-weight: 800; letter-spacing: -.02em; }
+.tag { margin-top: 24px; font-size: 34px; line-height: 1.3; color: var(--text-muted); max-width: 18ch; }
+.url { margin-top: 36px; font-size: 24px; font-weight: 600; }
+img { width: 360px; height: 360px; justify-self: center; filter: drop-shadow(0 30px 50px rgba(var(--shadow-tint), .8)); }
+</style>
+</head>
+<body>
+  <div>
+    <p class="eyebrow">Launcher for Java Edition</p>
+    <h1>Sapphire Client</h1>
+    <p class="tag">Light, ad-free, and built for steady frames.</p>
+    <p class="url">sapphireclient.org</p>
+  </div>
+  <img src="../site/assets/logo.png" alt="">
+</body>
+</html>

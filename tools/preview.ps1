@@ -1,8 +1,8 @@
-# Local preview of the website at http://localhost:8080/ (stop with Ctrl+C).
+# Local preview of the website (the site/ folder) at http://localhost:8080/ (stop with Ctrl+C).
 # A tiny static file server, only reachable from this PC. Nothing is installed.
 param([int]$Port = 8080)
 $ErrorActionPreference = 'Stop'
-$root = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path
+$root = (Resolve-Path (Join-Path $PSScriptRoot '..\site')).Path
 $types = @{ '.html'='text/html; charset=utf-8'; '.css'='text/css; charset=utf-8'; '.js'='text/javascript; charset=utf-8';
             '.png'='image/png'; '.webp'='image/webp'; '.ico'='image/x-icon'; '.svg'='image/svg+xml'; '.woff2'='font/woff2'; '.txt'='text/plain; charset=utf-8' }
 $listener = New-Object System.Net.HttpListener

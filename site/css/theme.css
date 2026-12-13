@@ -1,0 +1,47 @@
+/* Sapphire Client theme: the ONE place for colours on this site.
+   Sapphire comes from the launcher's src/SapphireClient.App/Themes/SapphireColors.axaml,
+   Dead Sapphire from DeadSapphireColors.axaml; keep them in step.
+   One hue family per theme: blues for Sapphire, neutral greys for Dead Sapphire.
+   Green or red never carry meaning on their own: notices always have an icon and a word. */
+
+:root,
+[data-theme="sapphire"] {
+  color-scheme: dark;
+  --bg-0: #05070D;              /* near-black */
+  --bg-1: #070D1F;
+  --bg-2: #0B1F4D;              /* deep sapphire */
+  --accent: #3B82F6;            /* glow: links, focus, highlights */
+  --accent-strong: #0F52BA;     /* sapphire */
+  --accent-soft: rgba(59, 130, 246, 0.16);
+  --on-accent: #FFFFFF;
+  --text: #FFFFFF;
+  --text-muted: #A9BCDA;        /* at least 4.5:1 on every panel */
+  --panel: rgba(12, 20, 38, 0.86);
+  --panel-2: rgba(18, 30, 58, 0.92);
+  --border: rgba(59, 130, 246, 0.22);
+  --border-strong: rgba(59, 130, 246, 0.45);
+  --header-bg: rgba(5, 7, 13, 0.80);
+  --shadow-tint: 6, 14, 40;     /* shadows take the background's hue, never plain grey */
+  --glow: 59, 130, 246;         /* r, g, b of the glow, for rgba() */
+  --art-filter: none;
+}
+
+[data-theme="dead"] {
+  --bg-0: #050506;
+  --bg-1: #0D0E10;
+  --bg-2: #18191C;
+  --accent: #E4E4E7;
+  --accent-strong: #A1A1AA;
+  --accent-soft: rgba(228, 228, 231, 0.12);
+  --on-accent: #0A0A0B;
+  --text: #FFFFFF;
+  --text-muted: #B4B4BB;
+  --panel: rgba(16, 17, 19, 0.88);
+  --panel-2: rgba(23, 24, 27, 0.92);
+  --border: rgba(255, 255, 255, 0.14);
+  --border-strong: rgba(228, 228, 231, 0.40);
+  --header-bg: rgba(5, 5, 6, 0.82);
+  --shadow-tint: 0, 0, 0;
+  --glow: 212, 212, 216;
+  --art-filter: grayscale(1) contrast(1.1);
+}

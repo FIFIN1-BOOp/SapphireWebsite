@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="sapphire">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -14,56 +14,34 @@
   <meta property="og:title" content="Changelog | Sapphire Client">
   <meta property="og:description" content="Every version of Sapphire Client and what changed in it.">
   <meta property="og:url" content="https://sapphireclient.org/changelog/">
-  <meta property="og:image" content="https://sapphireclient.org/assets/screens/home@2x.webp">
+  <meta property="og:image" content="https://sapphireclient.org/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Sapphire Client: the blue sapphire gem logo and the words: a light, ad-free launcher.">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/assets/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="/assets/logo.png">
   <link rel="preload" href="/fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/theme.css">
   <link rel="stylesheet" href="/css/site.css">
-  <script src="/js/menu.js"></script>
+  <script src="/js/theme.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- Navigation: the same in every page. -->
-  <header class="nav">
-    <div class="wrap nav-inner">
-      <a class="brand" href="/" aria-label="Sapphire Client home">
-        <img src="/assets/logo.png" alt="" width="38" height="38">
-        <span>Sapphire Client</span>
-      </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu"><span></span></button>
-      <nav class="nav-links" id="nav-menu" aria-label="Main">
-        <ul>
-          <li><a class="nav-link" href="/news/">News</a></li>
-          <li><a class="nav-link" href="/changelog/" aria-current="page">Changelog</a></li>
-          <li><a class="nav-link" href="/#features">Features</a></li>
-          <li><a class="nav-link" href="/support/">Support</a></li>
-          <li>
-            <details class="dropdown">
-              <summary>Socials <svg class="caret" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
-              <ul class="dropdown-menu">
-                <li>Discord <span class="soon">coming soon</span></li>
-                <li>YouTube <span class="soon">coming soon</span></li>
-                <li>TikTok <span class="soon">coming soon</span></li>
-              </ul>
-            </details>
-          </li>
-        </ul>
-        <a class="btn-download" href="/#download">Download</a>
-      </nav>
-      <div class="nav-backdrop" aria-hidden="true"></div>
+  <!-- Header: the same in every page (the current page's link has aria-current="page"). -->
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="/" aria-label="Sapphire Client home"><img src="/assets/logo.png" alt="" width="30" height="30"><span>Sapphire Client</span></a>
+      <nav class="nav-links" aria-label="Main"><a href="/#features">Features</a><a href="/news/">News</a><a href="/changelog/" aria-current="page">Changelog</a><a href="/support/">Support</a></nav>
+      <details class="menu"><summary>Menu</summary><nav aria-label="Main"><a href="/#features">Features</a><a href="/news/">News</a><a href="/changelog/" aria-current="page">Changelog</a><a href="/support/">Support</a><a href="/privacy.html">Privacy</a></nav></details>
+      <button class="theme-toggle" type="button" title="Switch theme"><span aria-hidden="true">◐</span><span class="vh">Switch to </span><span class="first">Dead</span><span class="rest"> Sapphire</span><span class="vh"> theme</span></button>
     </div>
   </header>
 
   <main id="main">
     <section class="page-hero" aria-labelledby="page-title">
-      <div class="hero-bg" aria-hidden="true">
-        <div class="sparkles"><i></i><i></i><i></i></div>
-        <span class="shard shard-1"></span><span class="shard shard-2"></span><span class="shard shard-3"></span>
-        <span class="shard shard-4"></span><span class="shard shard-5"></span><span class="shard shard-6"></span>
-      </div>
-      <div class="wrap reveal">
+      <div class="wrap">
         <p class="eyebrow">Release notes</p>
         <h1 id="page-title">Changelog</h1>
         <p>Every version of Sapphire Client and what changed in it.</p>
@@ -75,7 +53,7 @@
           To add a version: copy the whole <article class="release"> block below, paste it ABOVE this one
           (newest first), then change the id, version, date and lists. Delete any section that has no items.
         -->
-        <article class="release panel reveal" id="v0.9.0">
+        <article class="release panel" id="v0.9.0">
           <div class="release-head">
             <h2>Version 0.9.0</h2>
             <span class="tag">In development</span>
@@ -99,9 +77,14 @@
           <ul>
             <li>Frame recordings no longer include Minecraft's own AFK frame cap, which made the last seconds look like big drops.</li>
           </ul>
+          <h3 class="improved">Improved</h3>
+          <ul>
+            <li>Errors say so in words, not only in red: error messages start with "⚠" (and "⚠ Error" on pop-up messages), and a nearly broken item in the Armor HUD gets a "!" after its durability.</li>
+            <li>Fewer old files: only the newest 20 file check reports, Max performance backups and frame recordings are kept.</li>
+          </ul>
         </article>
 
-        <article class="release panel reveal" id="v0.8.0">
+        <article class="release panel" id="v0.8.0">
           <div class="release-head">
             <h2>Version 0.8.0</h2>
             <span class="tag">In development</span>
@@ -132,7 +115,7 @@
           </ul>
         </article>
 
-        <article class="release panel reveal" id="v0.7.0">
+        <article class="release panel" id="v0.7.0">
           <div class="release-head">
             <h2>Version 0.7.0</h2>
             <span class="tag">In development</span>
@@ -167,7 +150,7 @@
           </ul>
         </article>
 
-        <article class="release panel reveal" id="v0.6.0">
+        <article class="release panel" id="v0.6.0">
           <div class="release-head">
             <h2>Version 0.6.0</h2>
             <span class="tag">In development</span>
@@ -205,7 +188,7 @@
           </ul>
         </article>
 
-        <article class="release panel reveal" id="v0.5.0">
+        <article class="release panel" id="v0.5.0">
           <div class="release-head">
             <h2>Version 0.5.0</h2>
             <span class="tag">In development</span>
@@ -240,7 +223,7 @@
           </ul>
         </article>
 
-        <article class="release panel reveal" id="v0.4.0">
+        <article class="release panel" id="v0.4.0">
           <div class="release-head">
             <h2>Version 0.4.0</h2>
             <span class="tag">In development</span>
@@ -261,7 +244,7 @@
           </ul>
         </article>
 
-        <article class="release panel reveal" id="v0.3.0">
+        <article class="release panel" id="v0.3.0">
           <div class="release-head">
             <h2>Version 0.3.0</h2>
             <span class="tag">In development</span>
@@ -290,7 +273,7 @@
           </ul>
         </article>
 
-        <article class="release panel reveal" id="v0.2.0">
+        <article class="release panel" id="v0.2.0">
           <div class="release-head">
             <h2>Version 0.2.0</h2>
             <span class="tag">In development</span>
@@ -334,7 +317,7 @@
           </ul>
         </article>
 
-        <article class="release panel reveal" id="v0.1.0">
+        <article class="release panel" id="v0.1.0">
           <div class="release-head">
             <h2>Version 0.1.0</h2>
             <span class="tag">In development</span>

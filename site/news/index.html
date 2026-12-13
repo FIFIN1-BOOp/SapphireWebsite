@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="sapphire">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -14,56 +14,34 @@
   <meta property="og:title" content="News | Sapphire Client">
   <meta property="og:description" content="Announcements and stories from the Sapphire Client team.">
   <meta property="og:url" content="https://sapphireclient.org/news/">
-  <meta property="og:image" content="https://sapphireclient.org/assets/screens/home@2x.webp">
+  <meta property="og:image" content="https://sapphireclient.org/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Sapphire Client: the blue sapphire gem logo and the words: a light, ad-free launcher.">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/assets/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="/assets/logo.png">
   <link rel="preload" href="/fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/theme.css">
   <link rel="stylesheet" href="/css/site.css">
-  <script src="/js/menu.js"></script>
+  <script src="/js/theme.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- Navigation: the same in every page. -->
-  <header class="nav">
-    <div class="wrap nav-inner">
-      <a class="brand" href="/" aria-label="Sapphire Client home">
-        <img src="/assets/logo.png" alt="" width="38" height="38">
-        <span>Sapphire Client</span>
-      </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu"><span></span></button>
-      <nav class="nav-links" id="nav-menu" aria-label="Main">
-        <ul>
-          <li><a class="nav-link" href="/news/" aria-current="page">News</a></li>
-          <li><a class="nav-link" href="/changelog/">Changelog</a></li>
-          <li><a class="nav-link" href="/#features">Features</a></li>
-          <li><a class="nav-link" href="/support/">Support</a></li>
-          <li>
-            <details class="dropdown">
-              <summary>Socials <svg class="caret" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
-              <ul class="dropdown-menu">
-                <li>Discord <span class="soon">coming soon</span></li>
-                <li>YouTube <span class="soon">coming soon</span></li>
-                <li>TikTok <span class="soon">coming soon</span></li>
-              </ul>
-            </details>
-          </li>
-        </ul>
-        <a class="btn-download" href="/#download">Download</a>
-      </nav>
-      <div class="nav-backdrop" aria-hidden="true"></div>
+  <!-- Header: the same in every page (the current page's link has aria-current="page"). -->
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="/" aria-label="Sapphire Client home"><img src="/assets/logo.png" alt="" width="30" height="30"><span>Sapphire Client</span></a>
+      <nav class="nav-links" aria-label="Main"><a href="/#features">Features</a><a href="/news/" aria-current="page">News</a><a href="/changelog/">Changelog</a><a href="/support/">Support</a></nav>
+      <details class="menu"><summary>Menu</summary><nav aria-label="Main"><a href="/#features">Features</a><a href="/news/" aria-current="page">News</a><a href="/changelog/">Changelog</a><a href="/support/">Support</a><a href="/privacy.html">Privacy</a></nav></details>
+      <button class="theme-toggle" type="button" title="Switch theme"><span aria-hidden="true">◐</span><span class="vh">Switch to </span><span class="first">Dead</span><span class="rest"> Sapphire</span><span class="vh"> theme</span></button>
     </div>
   </header>
 
   <main id="main">
     <section class="page-hero" aria-labelledby="page-title">
-      <div class="hero-bg" aria-hidden="true">
-        <div class="sparkles"><i></i><i></i><i></i></div>
-        <span class="shard shard-1"></span><span class="shard shard-2"></span><span class="shard shard-3"></span>
-        <span class="shard shard-4"></span><span class="shard shard-5"></span><span class="shard shard-6"></span>
-      </div>
-      <div class="wrap reveal">
+      <div class="wrap">
         <p class="eyebrow">Latest</p>
         <h1 id="page-title">News</h1>
         <p>Announcements and stories from the Sapphire Client team.</p>
@@ -72,7 +50,7 @@
     <div class="page-body narrow">
       <!-- Newest post first. To add a post: copy one <li> block, and copy news/introducing-sapphire-client.html as the post page. -->
       <ul class="post-list">
-        <li class="post-card panel lift reveal">
+        <li class="post-card panel">
           <p class="post-meta"><time datetime="2026-12-10">December 10, 2026</time> · <span class="tag">Announcement</span></p>
           <h2><a href="/news/introducing-sapphire-client.html">Introducing Sapphire Client</a></h2>
           <p>A lightweight, ad-free launcher for Minecraft: Java Edition, built for performance. Here's what it does, what's in the first version, and what comes next.</p>

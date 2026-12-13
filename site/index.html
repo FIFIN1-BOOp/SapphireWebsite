@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="sapphire">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Sapphire Client: a lightweight, ad-free launcher built for performance</title>
+  <meta name="description" content="Sapphire Client is a lightweight, ad-free Minecraft: Java Edition launcher with profiles, a Modrinth mod browser and performance profiles. No ads, no telemetry.">
+  <meta name="theme-color" content="#05070D">
+  <link rel="canonical" href="https://sapphireclient.org/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Sapphire Client">
+  <meta property="og:title" content="Sapphire Client: a lightweight, ad-free launcher built for performance">
+  <meta property="og:description" content="Sapphire Client is a lightweight, ad-free Minecraft: Java Edition launcher with profiles, a Modrinth mod browser and performance profiles. No ads, no telemetry.">
+  <meta property="og:url" content="https://sapphireclient.org/">
+  <meta property="og:image" content="https://sapphireclient.org/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Sapphire Client: the blue sapphire gem logo and the words: a light, ad-free launcher.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/assets/logo.png">
+  <link rel="preload" href="/fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/theme.css">
+  <link rel="stylesheet" href="/css/site.css">
+  <script src="/js/theme.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header: the same in every page (the current page's link has aria-current="page"). -->
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="/" aria-label="Sapphire Client home"><img src="/assets/logo.png" alt="" width="30" height="30"><span>Sapphire Client</span></a>
+      <nav class="nav-links" aria-label="Main"><a href="/#features">Features</a><a href="/news/">News</a><a href="/changelog/">Changelog</a><a href="/support/">Support</a></nav>
+      <details class="menu"><summary>Menu</summary><nav aria-label="Main"><a href="/#features">Features</a><a href="/news/">News</a><a href="/changelog/">Changelog</a><a href="/support/">Support</a><a href="/privacy.html">Privacy</a></nav></details>
+      <button class="theme-toggle" type="button" title="Switch theme"><span aria-hidden="true">◐</span><span class="vh">Switch to </span><span class="first">Dead</span><span class="rest"> Sapphire</span><span class="vh"> theme</span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="download" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <a class="chip" href="/changelog/#v0.9.0"><b>New</b> 0.9.0: Max performance in one click</a>
+          <p class="eyebrow">Launcher for Minecraft: Java Edition</p>
+          <h1 id="hero-title">Sapphire Client</h1>
+          <p class="tagline">A light, ad-free launcher that gets you into the game fast and keeps your frames steady.</p>
+          <div class="actions">
+            <button class="btn btn-soon" type="button" disabled aria-describedby="not-out-yet">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              Coming soon
+            </button>
+            <a class="btn btn-ghost" href="#features">See features</a>
+          </div>
+          <div class="notice" role="note" id="not-out-yet">
+            <span class="icon" aria-hidden="true">⚠</span>
+            <div><strong>Not out yet</strong><p>Sapphire Client is still in testing. Downloads for Windows open with the first public release.</p></div>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="halo"></div>
+          <img src="/assets/logo.png" alt="" width="512" height="512">
+        </div>
+      </div>
+    </section>
+
+    <section class="block tight-bottom" id="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Features</p>
+          <h2 id="features-title">Set up once, play right away</h2>
+          <p>Profiles, mods and settings in one small app. No ads, no tracking.</p>
+        </div>
+        <ul class="cards">
+          <li class="card panel lift">
+            <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></svg></div>
+            <h3>One-click play</h3>
+            <p>Pick a profile and press Play. Each profile keeps its own mods, settings, resource packs and worlds.</p>
+          </li>
+          <li class="card panel lift">
+            <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg></div>
+            <h3>Mods from Modrinth</h3>
+            <p>Search, install and update Fabric mods. The mods they need come along, and every download is checked before it's used.</p>
+          </li>
+          <li class="card panel lift">
+            <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div>
+            <h3>Boost FPS</h3>
+            <p>Performance mods that fit your version, a Max performance preset, and Undo for every change.</p>
+          </li>
+        </ul>
+
+        <div class="shots">
+          <div class="feature-row">
+            <figure class="shot-frame">
+              <img src="/assets/screens/home.webp" srcset="/assets/screens/home.webp 1180w, /assets/screens/home@2x.webp 2360w"
+                   sizes="(max-width: 900px) calc(100vw - 56px), 620px" width="1180" height="740" loading="lazy" decoding="async"
+                   alt="The Sapphire Client home screen: the PvP profile for 1.21.11 with Fabric, a large Play button, profile cards and recently installed mods.">
+            </figure>
+            <div>
+              <h3>Your game, one click away</h3>
+              <p>Home shows what you played last, all your profiles and your newest mods at a glance.</p>
+            </div>
+          </div>
+          <div class="feature-row reverse">
+            <figure class="shot-frame">
+              <img src="/assets/screens/mods.webp" srcset="/assets/screens/mods.webp 1180w, /assets/screens/mods@2x.webp 2360w"
+                   sizes="(max-width: 900px) calc(100vw - 56px), 620px" width="1180" height="740" loading="lazy" decoding="async"
+                   alt="The mod browser: a grid of Modrinth mods such as Fabric API, Sodium and Iris Shaders, with Install buttons and filters for version and loader.">
+            </figure>
+            <div>
+              <h3>Thousands of mods, one click each</h3>
+              <p>Read a mod's page, install it, update everything with one button, and import or export <code>.mrpack</code> modpacks.</p>
+            </div>
+          </div>
+          <div class="feature-row">
+            <figure class="shot-frame">
+              <img src="/assets/screens/profile.webp" srcset="/assets/screens/profile.webp 1180w, /assets/screens/profile@2x.webp 2360w"
+                   sizes="(max-width: 900px) calc(100vw - 56px), 620px" width="1180" height="740" loading="lazy" decoding="async"
+                   alt="A profile's Game settings tab with sliders for render distance, simulation distance, max framerate, field of view and brightness.">
+            </figure>
+            <div>
+              <h3>A profile for every way you play</h3>
+              <p>Tune render distance, frame limit and more with friendly controls, and set memory per profile.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block band" id="performance" aria-labelledby="perf-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Performance</p>
+          <h2 id="perf-title">Steady frames, not just big numbers</h2>
+          <p>Fewer stutters without digging through settings. Every change shows first, and Undo puts it back.</p>
+        </div>
+        <ul class="stats" aria-label="Sapphire Client in numbers">
+          <li><span class="v">0</span> <span class="l">ads</span></li>
+          <li><span class="v">0</span> <span class="l">trackers</span></li>
+          <li><span class="v">Signed</span> <span class="l">releases, checked at every start</span></li>
+        </ul>
+        <div class="feature-row reverse">
+          <figure class="shot-frame">
+            <img src="/assets/screens/boost.webp" srcset="/assets/screens/boost.webp 1180w, /assets/screens/boost@2x.webp 2360w"
+                 sizes="(max-width: 900px) calc(100vw - 56px), 620px" width="1180" height="740" loading="lazy" decoding="async"
+                 alt="The Boost FPS panel listing performance mods such as Sodium, Lithium and FerriteCore, what each one improves, and a Download all button.">
+          </figure>
+          <div>
+            <h3>Boost FPS shows what's missing</h3>
+            <p>It checks a profile for well-known performance mods, says in one line what each one improves, and installs the missing ones with one click. Mods that would clash with yours are skipped, with the reason.</p>
+          </div>
+        </div>
+        <ul class="cards four spaced">
+          <li class="card panel lift">
+            <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h10M4 18h6"/><path d="m17 15 3 3-3 3"/></svg></div>
+            <h3>Max performance</h3>
+            <p>One click lowers the costliest game and Sodium settings. It only ever lowers a setting, and Undo puts each value back.</p>
+          </li>
+          <li class="card panel lift">
+            <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18h16"/><path d="M6 14l4-5 4 3 4-6"/></svg></div>
+            <h3>Fewer stutters</h3>
+            <p>Tuned Java settings, including a low-latency preset for Java 21 or newer, keep garbage-collection pauses short.</p>
+          </li>
+          <li class="card panel lift">
+            <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg></div>
+            <h3>Out of the way</h3>
+            <p>While you play, the launcher waits in the tray and does nothing: no animations, no downloads, no background work.</p>
+          </li>
+          <li class="card panel lift">
+            <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></div>
+            <h3>Smart memory</h3>
+            <p>A memory suggestion based on your PC and your mods, and a warning in words when your PC is low on free memory.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" id="files" aria-labelledby="files-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Safety and privacy</p>
+          <h2 id="files-title">Your files, your rules</h2>
+          <p>Sapphire Client looks after its own files and leaves yours alone.</p>
+        </div>
+        <ul class="cards four">
+          <li class="card panel lift">
+            <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></div>
+            <h3>Signed launcher files</h3>
+            <p>Every release comes with a signed list of its files. The launcher checks itself against it each time it starts.</p>
+          </li>
+          <li class="card panel lift">
+            <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg></div>
+            <h3>One-click Repair</h3>
+            <p>If a launcher file was changed, Repair puts the original back. Mod changes can be undone with one click too.</p>
+          </li>
+          <li class="card panel lift">
+            <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m5.6 5.6 12.8 12.8"/></svg></div>
+            <h3>No telemetry</h3>
+            <p>No ads, no tracking and no usage data. Your sign-in stays on your PC, in Windows Credential Manager.</p>
+          </li>
+          <li class="card panel lift">
+            <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z"/></svg></div>
+            <h3>Your mods stay yours</h3>
+            <p>Mods, configs, resource packs, worlds and profiles are never checked, blocked or reported.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block band" id="updates" aria-labelledby="updates-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Updates</p>
+          <h2 id="updates-title">What's new</h2>
+        </div>
+        <div class="updates">
+          <article class="panel lift">
+            <div class="release-head">
+              <h3>Version 0.9.0</h3>
+              <span class="tag">In development</span>
+              <time datetime="2026-12-13">December 13, 2026</time>
+            </div>
+            <ul class="check-list">
+              <li>Max performance in one click, with Undo</li>
+              <li>Low latency (ZGC) Java preset and a low-memory warning</li>
+              <li>C2ME and ScalableLux in Boost FPS</li>
+            </ul>
+            <a class="more-link" href="/changelog/">Full changelog</a>
+          </article>
+          <article class="panel lift">
+            <p class="eyebrow">Latest news</p>
+            <h3><a href="/news/introducing-sapphire-client.html">Introducing Sapphire Client</a></h3>
+            <p class="post-meta"><time datetime="2026-12-10">December 10, 2026</time></p>
+            <p>What Sapphire Client is, what's in the first version, and what comes next.</p>
+            <a class="more-link" href="/news/introducing-sapphire-client.html">Read more</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="faq" aria-labelledby="faq-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">FAQ</p>
+          <h2 id="faq-title">Questions</h2>
+        </div>
+        <div class="faq">
+          <details class="panel">
+            <summary>When can I download it?</summary>
+            <div><p>Sapphire Client is still in testing. The download button goes live with the first public release.</p></div>
+          </details>
+          <details class="panel">
+            <summary>Do I need to own Minecraft?</summary>
+            <div><p>Yes. You sign in with your Microsoft account, and Sapphire Client checks that it owns Minecraft: Java Edition. There is no offline mode.</p></div>
+          </details>
+          <details class="panel">
+            <summary>Does Sapphire Client see my password?</summary>
+            <div><p>No. You sign in on Microsoft's own page in your web browser. Your sign-in is saved only on your PC.</p></div>
+          </details>
+          <details class="panel">
+            <summary>Is Sapphire Client made by Mojang or Microsoft?</summary>
+            <div><p>No. It's an independent project, not an official Minecraft product, and not approved by or associated with Mojang or Microsoft.</p></div>
+          </details>
+        </div>
+        <p><a class="more-link" href="/support/">More answers on the Support page</a></p>
+
+        <div class="join panel spaced">
+          <p class="eyebrow">Community</p>
+          <h2>Join us</h2>
+          <p>A Sapphire Client Discord server is planned: a place for news, help and ideas. The link will appear here when it opens.</p>
+          <button class="btn btn-soon" type="button" disabled>Discord coming soon</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer: the same in every page. -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="disclaimer">NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</p>
+      <ul class="footer-links">
+        <li>Contact: <a href="mailto:support@sapphireclient.org">support@sapphireclient.org</a></li>
+        <li><a href="/privacy.html">Privacy policy</a></li>
+        <li>© 2026 Sapphire Client</li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
