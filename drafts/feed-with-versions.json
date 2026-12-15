@@ -1,6 +1,18 @@
 {
   "posts": [
     {
+      "title": "Sapphire Client 0.11.0",
+      "date": "2026-12-15",
+      "summary": "Java 25 for a profile if you want it, Java settings that fit your PC, and seven optional performance mods to try in Boost FPS.",
+      "url": "/changelog/#v0.11.0"
+    },
+    {
+      "title": "Sapphire Client 0.10.0",
+      "date": "2026-12-15",
+      "summary": "A settings search that jumps to the setting, your own launcher background, mods you can get without leaving the game, and fourteen new in-game features.",
+      "url": "/changelog/#v0.10.0"
+    },
+    {
       "title": "Sapphire Client 0.9.0",
       "date": "2026-12-13",
       "summary": "Max performance in one click with Undo, a low-latency Java preset, C2ME and ScalableLux in Boost FPS, and a warning when your PC is low on memory.",
