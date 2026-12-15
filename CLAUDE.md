@@ -8,19 +8,21 @@ This repository is **public** and holds the website only.
   `main` that touches it (Pages source: "GitHub Actions"). Everything outside `site/` (this file, `README.md`,
   `tools/`) is never served.
 - Pages (plain HTML) in `site/`: `index.html` (home), `news/index.html` + one file per post in `news/`,
-  `changelog/index.html`, `support/index.html`, `privacy.html`, `404.html`.
+  `support/index.html`, `privacy.html`, `404.html`.
+- **Changelogs are hidden until the full public release** (fix round 11, #4): the changelog page, the Home "What's new"
+  card, the hero's "New" chip and the version posts in the news feed live in `drafts/` (never published). New versions
+  still get their entry in `drafts/changelog/index.html`. See `drafts/README.md` for how to bring them back.
 - The header and footer are repeated in every page, marked with HTML comments. Change all pages together.
-  The current page's links carry `aria-current="page"`. The header has the desktop links, a `<details class="menu">`
-  for phones (works without the script) and the theme button.
-- New changelog version: copy one `<article class="release">` block in `site/changelog/index.html` and paste it above (newest first).
+  The current page's links carry `aria-current="page"`. The header has the desktop links and a `<details class="menu">`
+  for phones (works without the script). There is no theme button: the site shows only the Sapphire theme.
+- New changelog version: copy one `<article class="release">` block in `drafts/changelog/index.html` and paste it above (newest first).
   Section headings use the classes `added`, `improved`, `fixed` (the mark in front comes from the CSS).
 - New news post: copy one `<li class="post-card">` in `site/news/index.html`, copy a post page in `site/news/`, and add the post to `site/news/feed.json` (title, date as YYYY-MM-DD, one-line summary, url on this site). The launcher's Home page reads that file as plain data: keep it small (under 64 KB), only links to sapphireclient.org, no HTML.
-- `site/css/theme.css`: the ONE place for colours. Two themes: Sapphire (from the launcher's
-  `src/SapphireClient.App/Themes/SapphireColors.axaml`) and Dead Sapphire (`DeadSapphireColors.axaml`), switched by
-  `data-theme` on `<html>`. Keep them in step with the launcher.
+- `site/css/theme.css`: the ONE place for colours: the Sapphire theme (from the launcher's
+  `src/SapphireClient.App/Themes/SapphireColors.axaml`). Dead Sapphire stays a secret launcher theme and is not on
+  the website (fix round 11, #1). Keep it in step with the launcher.
 - `site/css/site.css`: layout, components and motion; uses only the variables from `theme.css`.
-- `site/js/theme.js`: the ONLY script. It switches the theme (the choice is kept in localStorage under
-  `sapphire-theme`, never a cookie) and closes the phone menu. Without it the site still works, in the Sapphire theme.
+- `site/js/menu.js`: the ONLY script. It closes the phone menu; it stores nothing (no localStorage, no cookies).
 - `site/fonts/InterVariable.woff2` + `site/fonts/LICENSE-Inter.txt`: self-hosted Inter (SIL Open Font License).
 - `site/assets/logo.png`, `site/assets/favicon.ico`: one file each, replaceable. They come from the launcher repo's `design/exports/` (`icon-512.png`, `sapphire.ico`).
 - `site/assets/og.png`: the 1200×630 social preview. Source: `tools/og.html` (render it with headless Edge, see the comment in it).
@@ -37,13 +39,13 @@ So: no inline `<script>`, no inline `style="..."` attributes and no `<style>` bl
 2. Every page: description, canonical, Open Graph and `twitter:card` = summary_large_image with the PNG `og.png`.
 3. Animate only `transform` and `opacity`, at the screen's own rate (no `steps()`); everything inside
    `@media (prefers-reduced-motion: no-preference)`.
-4. One hue family per theme: blues in Sapphire, greys in Dead Sapphire (images get `--art-filter`).
+4. One hue family: blues.
 5. Button labels never wrap (`white-space: nowrap`); on very small phones buttons take the full width.
 6. Eased gradients: many stops along a curve, never just two.
 7. Slashed zeros in code (`font-variant-numeric: slashed-zero`).
 8. Overlapping parts (the gem and its glow) animate as one isolated group.
 9. Highlights ("New" chip) are solid accent with contrasting text.
-10. Colours only from `theme.css`, both themes.
+10. Colours only from `theme.css`.
 11. Visible 3 px focus ring on `:focus-visible`; never removed.
 12. No sideways scrolling at 320, 360, 375, 768 or 1440 px (grid items may shrink, tables stack on phones).
 13. Body text 17 px, never below 15 px; weight 400 or more; muted text at least 4.5:1.
@@ -54,7 +56,7 @@ So: no inline `<script>`, no inline `style="..."` attributes and no `<style>` bl
 
 ## Rules (permanent)
 - **Website only.** No launcher code, no keys, no tokens, no secrets, no private email addresses or personal data in this repo. It is public.
-- **Plain HTML + CSS + minimal JS** (only `site/js/theme.js`). No frameworks, build steps, trackers, analytics, cookies, external fonts or CDNs. Everything is served from this site. Keep pages fast and light.
+- **Plain HTML + CSS + minimal JS** (only `site/js/menu.js`). No frameworks, build steps, trackers, analytics, cookies, external fonts or CDNs. Everything is served from this site. Keep pages fast and light.
 - **Responsive and accessible:** phone to desktop, good contrast, alt text on every meaningful image, visible keyboard focus, respect reduced motion.
 - **Every page's footer** shows "NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.", the contact email (support@sapphireclient.org, as a mailto link) and a link to the privacy policy.
 - **Never use Minecraft's logo, fonts or official artwork** (including Mojang's default skins). Only our own screenshots of our own launcher, with sample accounts that use original names and skins.
