@@ -1,6 +1,12 @@
 {
   "posts": [
     {
+      "title": "Sapphire Client 0.12.0",
+      "date": "2026-12-16",
+      "summary": "Every game setting inside the profile with copying between profiles, News on Home, and a new F5 / Camera section, item lock and shield colours in game.",
+      "url": "/changelog/#v0.12.0"
+    },
+    {
       "title": "Sapphire Client 0.11.0",
       "date": "2026-12-15",
       "summary": "Java 25 for a profile if you want it, Java settings that fit your PC, and seven optional performance mods to try in Boost FPS.",
