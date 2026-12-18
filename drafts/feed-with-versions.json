@@ -1,6 +1,12 @@
 {
   "posts": [
     {
+      "title": "Sapphire Client 0.14.0",
+      "date": "2026-12-18",
+      "summary": "A typing test in the launcher and in game, bigger dropped items, Anti fog, Anti darkness and an elytra swap key.",
+      "url": "/changelog/#v0.14.0"
+    },
+    {
       "title": "Sapphire Client 0.13.0",
       "date": "2026-12-16",
       "summary": "New profiles for Minecraft 1.20.5 and newer start on Java 25, with one click back to Java 21.",
