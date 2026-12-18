@@ -1,6 +1,12 @@
 {
   "posts": [
     {
+      "title": "Sapphire Client 0.15.0",
+      "date": "2026-12-18",
+      "summary": "An instant item switch, Shield status on for everyone, and a gentler Anti fog default.",
+      "url": "/changelog/#v0.15.0"
+    },
+    {
       "title": "Sapphire Client 0.14.0",
       "date": "2026-12-18",
       "summary": "A typing test in the launcher and in game, bigger dropped items, Anti fog, Anti darkness and an elytra swap key.",
